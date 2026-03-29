@@ -11,14 +11,21 @@
 
 # next.js
 /.next/
+/.next-dev/
 /out/
 
 # production
 /build
+/public/videos
+/public/audio
+/public/agent-browsers
 
 # misc
 .DS_Store
 *.pem
+trendpilot.db
+trendpilot.db-shm
+trendpilot.db-wal
 
 # debug
 npm-debug.log*
